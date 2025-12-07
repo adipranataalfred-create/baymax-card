@@ -1,27 +1,36 @@
-/* Basic Reset & Modern Background */
-* {
+/* Global Reset for Box Model */
+*, *::before, *::after {
   box-sizing: border-box;
+}
+
+/* Importing Google Font (Poppins) */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap');
+
+/* Memastikan tidak ada margin/padding default pada HTML/Body */
+html, body {
   margin: 0;
   padding: 0;
+  width: 100%;
+  height: 100%;
 }
+
+/* Basic Reset & Modern Background */
 body {
   font-family: 'Poppins', sans-serif; 
   /* BACKGROUND UTAMA PUTIH */
   background: #ffffff; 
   min-height: 100vh;
-  /* KUNCI: Setel lebar ke 100% viewport width */
-  width: 100vw; 
+  /* KUNCI: Flexbox untuk pemusatan yang kuat */
   display: flex;
-  justify-content: center; /* Memusatkan secara horizontal */
-  align-items: center; /* Memusatkan secara vertikal */
-  /* Pastikan tidak ada scroll horizontal */
+  justify-content: center; /* Memusatkan horizontal */
+  align-items: center; /* Memusatkan vertikal */
+  /* Pastikan tidak ada scrollbar horizontal yang merusak lebar */
   overflow-x: hidden; 
-  overflow-y: scroll; /* Izinkan scroll vertikal jika konten panjang */
+  overflow-y: auto; 
 }
-/* Importing Google Font (Poppins) */
-@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap');
 
 .magic-stage {
+  /* Main container */
   display: flex;
   flex-direction: column;
   justify-content: center;
@@ -29,17 +38,22 @@ body {
   
   width: 90%; 
   max-width: 450px; 
-  
   /* KUNCI: Margin otomatis untuk pemusatan yang kuat */
   margin: 0 auto; 
   
   padding: 30px;
-  /* STAGE BACKGROUND PUTIH (opsional, tergantung pada gaya) */
+  /* STAGE BACKGROUND PUTIH */
   background: rgba(255, 255, 255, 0.9); 
-  /* ... (styling lainnya) ... */
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1); 
+  backdrop-filter: blur(5px); 
+  -webkit-backdrop-filter: blur(5px);
+  min-height: 500px;
+  border: 1px solid rgba(0, 0, 0, 0.1);
   position: relative;
   z-index: 1; 
 }
+
 /* Glowing Border Effect for Stage (Hitam/Putih) */
 .magic-stage::before {
   content: '';
@@ -111,7 +125,7 @@ body {
 /* Card Back Design (Baymax Image) */
 .card-back {
   background: white; 
-  background-image: url('./baymax.jpg'); /* 👈 ASUMSI GAMBAR ADA DI SINI */
+  background-image: url('./baymax.jpg'); 
   background-size: 70%; 
   background-position: center;
   background-repeat: no-repeat;
