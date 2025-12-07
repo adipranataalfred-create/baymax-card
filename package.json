@@ -1,7 +1,7 @@
 {
   "name": "baymax-card",
   "version": "0.1.0",
-  "homepage": "https://adipranataalfred.github.io/baymax-card",
+  "homepage": "https://adipranataalfred-create.github.io/baymax-card",
   "private": true,
   "dependencies": {
     "@testing-library/dom": "^10.4.1",
@@ -39,6 +39,8 @@
       "last 1 safari version"
     ]
   },
+  "predeploy": "npm run build",
+  "deploy": "gh-pages -d build",
   "devDependencies": {
     "gh-pages": "^6.3.0"
   }
