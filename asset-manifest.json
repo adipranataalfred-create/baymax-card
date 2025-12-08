@@ -1,16 +1,16 @@
 {
   "files": {
-    "main.css": "/baymax-card/static/css/main.84527e41.css",
+    "main.css": "/baymax-card/static/css/main.c80e9826.css",
     "main.js": "/baymax-card/static/js/main.85376a94.js",
     "static/js/453.5645183e.chunk.js": "/baymax-card/static/js/453.5645183e.chunk.js",
     "static/media/baymax.jpg": "/baymax-card/static/media/baymax.6cb3970a4354248de82e.jpg",
     "index.html": "/baymax-card/index.html",
-    "main.84527e41.css.map": "/baymax-card/static/css/main.84527e41.css.map",
+    "main.c80e9826.css.map": "/baymax-card/static/css/main.c80e9826.css.map",
     "main.85376a94.js.map": "/baymax-card/static/js/main.85376a94.js.map",
     "453.5645183e.chunk.js.map": "/baymax-card/static/js/453.5645183e.chunk.js.map"
   },
   "entrypoints": [
-    "static/css/main.84527e41.css",
+    "static/css/main.c80e9826.css",
     "static/js/main.85376a94.js"
   ]
 }
